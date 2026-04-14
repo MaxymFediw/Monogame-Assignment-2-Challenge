@@ -40,7 +40,7 @@ namespace Monogame_Assignment_2_Challenge
 
             star = new Rectangle(87, 50, 60, 60);
 
-            ring = new Rectangle(80, 90, 74, 8);
+            ring = new Rectangle(80, 90, 70, 8);
             
             base.Initialize();
         }
