@@ -16,6 +16,8 @@ namespace Monogame_Assignment_2_Challenge
 
         Rectangle Window;
 
+        SpriteFont textFont;
+
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
@@ -40,7 +42,7 @@ namespace Monogame_Assignment_2_Challenge
 
             star = new Rectangle(87, 50, 60, 60);
 
-            ring = new Rectangle(80, 90, 70, 8);
+            ring = new Rectangle(75, 78, 85, 8);
             
             base.Initialize();
         }
@@ -55,6 +57,8 @@ namespace Monogame_Assignment_2_Challenge
             circleTexture = Content.Load<Texture2D>("circle");
 
             lilGuyTexture = Content.Load<Texture2D>("lilGuy");
+
+            textFont = Content.Load<SpriteFont>("TextFont");
 
             // TODO: use this.Content to load your game content here
         }
@@ -88,6 +92,8 @@ namespace Monogame_Assignment_2_Challenge
             _spriteBatch.Draw(lilGuyTexture, new Vector2(250, 300), Color.White);
 
             _spriteBatch.Draw(circleTexture, ring, Color.Brown);
+
+            _spriteBatch.DrawString(textFont, "Dream To The Moon!", new Vector2(58, 520), Color.Lime);
 
             _spriteBatch.End();
 

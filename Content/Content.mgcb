@@ -49,3 +49,10 @@
 /processorParam:TextureFormat=Color
 /build:rectangle.png
 
+#begin textFont.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/processorParam:PremultiplyAlpha=True
+/processorParam:TextureFormat=Compressed
+/build:textFont.spritefont
+
